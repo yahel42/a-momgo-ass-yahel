@@ -18,7 +18,7 @@ class Deployment(BaseTable):
     __tablename__ = "deployments"
     id: Mapped[int] = mapped_column(Sequence("id_seq", start=1), primary_key=True)
     db_name: Mapped[str]
-    status: Mapped[Enum] = mapped_column(Enum(Status))
+    status: Mapped[Status]
     user_name: Mapped[str]
     creation_time: Mapped[datetime.datetime] = mapped_column(DateTime)
 
