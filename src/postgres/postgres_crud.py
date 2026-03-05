@@ -1,7 +1,5 @@
 from datetime import datetime
-
 from sqlalchemy.orm import Session
-
 from src.postgres import Status, engine, Deployment
 
 

@@ -1,8 +1,4 @@
-import json
-
 from fastapi import APIRouter
-
-from src.generals.exceptions import NotValidObjException
 from src.oparation.create_db import create_db
 
 router = APIRouter(prefix="/deployments", tags=["deployments"])

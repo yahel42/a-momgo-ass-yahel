@@ -1,4 +1,4 @@
-from sqlalchemy import create_engine, MetaData, Enum, DateTime
+from sqlalchemy import create_engine, MetaData, DateTime
 from sqlalchemy import Sequence
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 import datetime

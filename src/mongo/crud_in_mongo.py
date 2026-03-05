@@ -1,5 +1,3 @@
-import pymongo
-
 from src.mongo import client
 
 
